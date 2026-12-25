@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Tajawal', system-ui, sans-serif; background: #F4F6EF; color: #0E1A0B; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+input, select { font-family: inherit; }
+
+.wrap { max-width: 480px; margin: 0 auto; min-height: 100vh; padding-bottom: 90px; }
+.header { background: linear-gradient(180deg, #0B1208, #1F2E14); color: #fff; padding: 24px 20px 20px; }
+.header h1 { margin: 0; font-size: 20px; }
+.header small { color: #C4DC7C; }
+.card { background: #fff; border-radius: 18px; padding: 14px; box-shadow: 0 4px 12px rgba(0,0,0,.06); margin: 12px 20px; }
+.btn { height: 48px; border: none; border-radius: 14px; background: linear-gradient(180deg, #8DB045, #5E7D2E); color: #fff; font-weight: 800; font-size: 15px; width: 100%; }
+.btn.secondary { background: #E9F2D6; color: #3F5A1C; }
+.btn.danger { background: #F6E3DE; color: #8A3B2C; }
+.btn:disabled { opacity: .5; }
+.input { width: 100%; height: 48px; border-radius: 12px; border: 1px solid #D5DEC5; padding: 0 12px; font-size: 15px; background: #fff; margin-top: 6px; }
+.label { font-size: 13px; color: #5E6B4C; display: block; margin-top: 12px; }
+.muted { color: #6B7A5A; font-size: 13px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.badge { display: inline-block; padding: 4px 10px; border-radius: 10px; font-size: 12px; font-weight: 700; background: #E9F2D6; color: #3F5A1C; }
+.badge.warn { background: #FFF1D6; color: #8A5A0B; }
+.badge.bad { background: #F6E3DE; color: #8A3B2C; }
+.tabbar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 480px; background: #fff; border-top: 1px solid #E4EBD6; display: flex; justify-content: space-around; padding: 10px 8px 16px; z-index: 10; }
+.tabbar a { font-size: 12px; text-align: center; color: #8A9677; font-weight: 700; }
+.tabbar a.on { color: #5E7D2E; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 20px; }
+.chips { display: flex; gap: 8px; padding: 14px 20px 0; overflow-x: auto; }
+.chip { height: 36px; padding: 0 14px; border-radius: 12px; background: #fff; font-weight: 700; font-size: 13px; border: none; white-space: nowrap; }
+.chip.on { background: #5E7D2E; color: #fff; }
+.msg { margin: 12px 20px; padding: 12px; border-radius: 12px; background: #F6E3DE; color: #8A3B2C; font-size: 14px; }
+.ok { background: #E9F2D6; color: #3F5A1C; }

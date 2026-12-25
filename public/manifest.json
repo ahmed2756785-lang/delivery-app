@@ -1,0 +1,10 @@
+{
+  "name": "توصيل رداع",
+  "short_name": "توصيل رداع",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1208",
+  "theme_color": "#0B1208",
+  "lang": "ar",
+  "dir": "rtl"
+}
